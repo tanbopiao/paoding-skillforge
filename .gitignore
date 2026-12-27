@@ -1,0 +1,7 @@
+dist/
+build/
+*.egg-info/
+.nfs*
+__pycache__/
+*.pyc
+.paoding-snapshots/
